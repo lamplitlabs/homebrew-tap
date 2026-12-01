@@ -1,5 +1,5 @@
 # Written by scripts/brew-formula.sh in https://github.com/lamplitlabs/hive
-# from the SHA256SUMS of the release v0.1.8. The next release writes this file
+# from the SHA256SUMS of the release v0.1.15. The next release writes this file
 # again, so a change made here by hand is lost: change the script.
 class HivefleetHand < Formula
   desc "Small program a machine runs to take work from a Hive on another machine"
@@ -8,23 +8,23 @@ class HivefleetHand < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.8/hand-v0.1.8-aarch64-apple-darwin.tar.gz"
-      sha256 "88e37cab3b32ba457d7f2fab3529294eb1ad6ee727b2ad71e55e97f460f610dc"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-aarch64-apple-darwin.tar.gz"
+      sha256 "f0661ddf712c4edd5a68e0e3f25617edf7ba98e4e40d0bdaea026a0d9e3cef69"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.8/hand-v0.1.8-x86_64-apple-darwin.tar.gz"
-      sha256 "9014872fed7dc25841d6a395ef28766456cc7587290741a1878f9ba1deac5136"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-x86_64-apple-darwin.tar.gz"
+      sha256 "2a5e3211204fb443d4c9ad2b57563b0aedede192008c075b402bc9db51eada10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.8/hand-v0.1.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f9387bfd7102b17d675656741270e41877c3b2df6d5b7ae65e863b39ecbd27b6"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9714f05e70eb555641f81e2834bc7e66510618c6c82a09c14f67f4cd66a105d7"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.8/hand-v0.1.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e635cf14d76a6077564b27bfbe1c49b785b8e835aad5cca6613eabc4277e23c4"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c7fbf976b554c9a3a4bd3d4d95ea9173e48daa40cef0876bbdc7e8364a599533"
     end
   end
 
