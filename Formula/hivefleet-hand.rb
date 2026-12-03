@@ -1,5 +1,5 @@
 # Written by scripts/brew-formula.sh in https://github.com/lamplitlabs/hive
-# from the SHA256SUMS of the release v0.1.15. The next release writes this file
+# from the SHA256SUMS of the release v0.1.16. The next release writes this file
 # again, so a change made here by hand is lost: change the script.
 class HivefleetHand < Formula
   desc "Small program a machine runs to take work from a Hive on another machine"
@@ -8,23 +8,23 @@ class HivefleetHand < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-aarch64-apple-darwin.tar.gz"
-      sha256 "f0661ddf712c4edd5a68e0e3f25617edf7ba98e4e40d0bdaea026a0d9e3cef69"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.16/hand-v0.1.16-aarch64-apple-darwin.tar.gz"
+      sha256 "ac6774bdd41c5ce46021010f8fa0db8eba8886a368714663a16488ff1a3d6c80"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-x86_64-apple-darwin.tar.gz"
-      sha256 "2a5e3211204fb443d4c9ad2b57563b0aedede192008c075b402bc9db51eada10"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.16/hand-v0.1.16-x86_64-apple-darwin.tar.gz"
+      sha256 "5a30a8a27c2de6989a2f37f6922c987532535983d449b7fe8d4c3c066b561b57"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9714f05e70eb555641f81e2834bc7e66510618c6c82a09c14f67f4cd66a105d7"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.16/hand-v0.1.16-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f1e7abc90ca4e96648a0714de02dcdaf8f67b614fedfd7c3ad4329eb400fa313"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.15/hand-v0.1.15-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c7fbf976b554c9a3a4bd3d4d95ea9173e48daa40cef0876bbdc7e8364a599533"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.16/hand-v0.1.16-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "92b887b2543fd9fa793b8670377855e158a6d6d4e92bdb1801522f299e1a77f4"
     end
   end
 
