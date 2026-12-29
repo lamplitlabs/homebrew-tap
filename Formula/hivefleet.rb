@@ -1,5 +1,5 @@
 # Written by scripts/brew-formula.sh in https://github.com/lamplitlabs/hive
-# from the SHA256SUMS of the release v0.1.40. The next release writes this file
+# from the SHA256SUMS of the release v0.1.42. The next release writes this file
 # again, so a change made here by hand is lost: change the script.
 class Hivefleet < Formula
   desc "Self-improving harness for coding agents that runs on your own machines"
@@ -8,23 +8,23 @@ class Hivefleet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.40/hive-v0.1.40-aarch64-apple-darwin.tar.gz"
-      sha256 "66fe2bffb75a3f7524145467071da81416a8e2bd3369162d00d6c17045f628e3"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.42/hive-v0.1.42-aarch64-apple-darwin.tar.gz"
+      sha256 "b8af83d3303df92fcde7abe53dd27f5f9dc045421b2c7c8e48b18b113e5904ba"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.40/hive-v0.1.40-x86_64-apple-darwin.tar.gz"
-      sha256 "4fb0eec17b5241ca482b632c32417d30218550defd341b7ed606a42a8f8446e0"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.42/hive-v0.1.42-x86_64-apple-darwin.tar.gz"
+      sha256 "9915a9f368bbf510ee3d637df0cdb276dbbe1165ea38f4b4de67a6eb96f48a19"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.40/hive-v0.1.40-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "127899e6d81928446951e07d7f3abe8ea595265935ca5115ecda3d059dcd266c"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.42/hive-v0.1.42-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d85a5f5e1550db0815d997b7a686844a8e7936f29a4c6644e3878f94d2fb7d84"
     end
     on_intel do
-      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.40/hive-v0.1.40-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a1adb63e61f6b46b16a748c321b36b88fe4318be9259bbe9a5ba1ce10530422f"
+      url "https://github.com/lamplitlabs/hive/releases/download/v0.1.42/hive-v0.1.42-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "70a2602eba3bd5052f9ce11612537eba67db0126400a43bd4bfb09aa6e2cbc92"
     end
   end
 
